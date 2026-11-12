@@ -6,7 +6,7 @@ The code can check bounded evidence consistency and calculate acceptance. It can
 
 ## Specification Generation
 
-Collection has started on three public procurement documents comprising 200 supplied pages. Three model IDs and three assigned repetitions cover 27 original fixed assignments; the additional Google supplement was cancelled before dispatch. Completion and failed captures are reported separately on the [generation results page](https://paloframework.org/PALO_BlueprintBench_Generation.html). Reference decisions are assistant drafts, and unknown charges remain reserved. This development study does not satisfy the external qualification gates.
+The study of three procurement documents comprising 200 supplied pages is closed incomplete. Three model configurations and three assigned repetitions cover 27 fixed assignments: 14 completed, five failed or incomplete, and eight not dispatched. The additional Google supplement was cancelled before dispatch. Outcomes are reported on the [generation results page](https://paloframework.org/PALO_BlueprintBench_Generation.html). Reference decisions are assistant drafts, and unknown charges remain reserved. This development study does not satisfy the external qualification gates.
 
 ## Gates before a qualified comparison
 
@@ -22,10 +22,12 @@ These gates are planned work. A public Git tag or a custodian's receipt alone do
 
 ## Open technical work
 
-Persistent proposition-bank reuse, external registration verification, family-aware aggregation/uncertainty and a validated human-effort workflow remain open. RFC 8785 serialization is not implemented. The eight-dimensional PBI composite is a proposal, not an available score.
+Persistent proposition-bank reuse, external registration verification, qualified family-aware uncertainty and a validated human-effort workflow remain open. A paired family bootstrap is available for development diagnostics and does not establish qualification. RFC 8785 serialization is not implemented. The eight-dimensional PBI composite is a proposal, not an available score.
 
 ## Independence
 
 The maintainer also develops PALO Workbench. This conflict is disclosed and requires independent participation; separate branding does not remove it. Model consultations are advisory. The maintainer cannot replace missing independent approval with a self-issued decision.
 
 [Study RFC](https://github.com/sev7enITA/PALO-BlueprintBench/blob/main/docs/specification-fidelity-study.md) | [Launch boundaries](https://github.com/sev7enITA/PALO-BlueprintBench/blob/main/docs/launch-readiness.md) | [Governance](https://github.com/sev7enITA/PALO-BlueprintBench/blob/main/GOVERNANCE.md)
+
+[Validation status](https://github.com/sev7enITA/PALO-BlueprintBench/blob/main/docs/validation-status-2026-11-12.md) | [Measurement protocol (draft)](https://github.com/sev7enITA/PALO-BlueprintBench/blob/main/docs/measurement-validation-protocol-draft.md) | [External review requirements](https://github.com/sev7enITA/PALO-BlueprintBench/blob/main/docs/external-review-requirements.md)
